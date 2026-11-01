@@ -29,5 +29,6 @@ go test ./...
 ```
 
 For Linux: `GOOS=linux GOARCH=amd64 go build -o dist/photon-server-linux-amd64 ./cmd/photon-server`
+
 For starting the server: `./photon-server-linux-amd64 -advertise <IP>`
 
